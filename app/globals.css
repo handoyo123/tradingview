@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #0a0a0a;
+  --color-bg-secondary: #141414;
+  --color-bg-card: #1a1a1a;
+  --color-border: #2a2a2a;
+  --color-text-primary: #fafafa;
+  --color-text-secondary: #a1a1aa;
+  --color-buy: #10b981;
+  --color-buy-dark: #059669;
+  --color-sell: #ef4444;
+  --color-sell-dark: #dc2626;
+  --color-gold: #f59e0b;
+  --color-purple: #8b5cf6;
+}
+
+:root {
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a3a;
+}
+
+/* Buy/Sell buttons */
+.btn-buy {
+  background: var(--color-buy);
+  color: white;
+  transition: all 0.2s;
+}
+.btn-buy:hover {
+  background: var(--color-buy-dark);
+}
+.btn-sell {
+  background: var(--color-sell);
+  color: white;
+  transition: all 0.2s;
+}
+.btn-sell:hover {
+  background: var(--color-sell-dark);
+}
+
+/* Card glow on hover */
+.card-glow {
+  transition: box-shadow 0.3s ease;
+}
+.card-glow:hover {
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+}
